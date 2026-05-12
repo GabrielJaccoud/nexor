@@ -1,0 +1,156 @@
+{
+  "project_info": {
+    "title": "NEXOR - Impacto Máximo",
+    "created": 1778279116.2996514,
+    "last_updated": 1778279339.587358,
+    "total_slides": 12
+  },
+  "slides": [
+    {
+      "id": "slide_01_cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_02_problem",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_03_solution",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_04_pillars",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_05_workflow",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_06_manual",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_07_capabilities",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "slide_08_usecases",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "slide_09_competitive",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "slide_10_roadmap",
+      "state": "edited",
+      "pageNum": 10
+    },
+    {
+      "id": "slide_11_market",
+      "state": "edited",
+      "pageNum": 11
+    },
+    {
+      "id": "slide_12_cta",
+      "state": "edited",
+      "pageNum": 12
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_01_cover",
+      "title": "NEXOR - Impacto Máximo",
+      "summary": "Apresentação épica do NEXOR como o sistema operacional de inteligência relacional que transforma conexões em oportunidades estratégicas.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_02_problem",
+      "title": "O Desafio dos Ecossistemas Modernos",
+      "summary": "Cenário cinematográfico mostrando os problemas que NEXOR resolve: informações perdidas, conexões não identificadas, oportunidades mortas.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_03_solution",
+      "title": "NEXOR - A Solução Transformadora",
+      "summary": "Transição visual para a solução: infraestrutura relacional cognitiva que compreende, mapeia, identifica e prevê com inteligência preditiva.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_04_pillars",
+      "title": "Os 4 Pilares do NEXOR",
+      "summary": "Apresentação dos quatro pilares fundamentais: IA de Leitura Relacional, Grafo Relacional Vivo, Memória Inteligente e Predição de Sinergias.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_05_workflow",
+      "title": "Como Funciona - Fluxo de Uso",
+      "summary": "Timeline cinematográfica mostrando o fluxo completo: antes da reunião, durante e depois, com automação inteligente em cada etapa.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_06_manual",
+      "title": "Manual de Uso - Passo a Passo",
+      "summary": "Guia intuitivo em 4 passos: criar perfil, conectar reunião, deixar IA trabalhar e receber insights automáticos.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_07_capabilities",
+      "title": "Potencialidades - O Que NEXOR Faz",
+      "summary": "Detalhamento das capacidades: inteligência preditiva, moderação IA, memória viva do ecossistema e índice multidimensional de conexão.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_08_usecases",
+      "title": "Casos de Uso - Aplicações Práticas",
+      "summary": "Três cenários cinematográficos: empresa em expansão, empreendedor em educação e ONG buscando sustentabilidade.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_09_competitive",
+      "title": "Diferencial Competitivo",
+      "summary": "Comparação visual com concorrentes (Affinity, Clay/Dex) mostrando a superioridade única do NEXOR em múltiplas dimensões.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_10_roadmap",
+      "title": "Roadmap Estratégico",
+      "summary": "Timeline de 4 fases: MVP, Matchmaking, Grafo Relacional e Ecossistema Global, mostrando evolução até 2027.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_11_market",
+      "title": "Modelo de Negócio & Mercado",
+      "summary": "Oportunidade de $2.3B com crescimento 28% ao ano, 5 segmentos-alvo e modelo de receita diversificado (SaaS, White Label, Inteligência).",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_12_cta",
+      "title": "Call to Action - O Futuro é Agora",
+      "summary": "Encerramento épico com mensagens transformadoras e chamada para ação: agende demo exclusiva e transforme seu ecossistema.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}

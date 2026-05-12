@@ -1,0 +1,156 @@
+{
+  "project_info": {
+    "title": "NEXOR LEGAL",
+    "created": 1778446647.7882757,
+    "last_updated": 1778538434.5179846,
+    "total_slides": 12
+  },
+  "slides": [
+    {
+      "id": "slide_01_cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_02_problem",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_03_market_opportunity",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_04_solution",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_05_four_pillars",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_06_market_segments",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_07_business_model",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "slide_08_financial_projections",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "slide_09_competitive_advantage",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "slide_10_roadmap",
+      "state": "edited",
+      "pageNum": 10
+    },
+    {
+      "id": "slide_11_investment_opportunity",
+      "state": "edited",
+      "pageNum": 11
+    },
+    {
+      "id": "slide_12_call_to_action",
+      "state": "edited",
+      "pageNum": 12
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_01_cover",
+      "title": "NEXOR LEGAL",
+      "summary": "Capa impressionante com logo NEXOR, tagline 'AI, Connected' e atmosfera luxury premium com rede neural luminosa",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_02_problem",
+      "title": "O Desafio",
+      "summary": "Apresentação do problema: 40% do tempo de advogados em tarefas administrativas, fragmentação de dados, perda de oportunidades",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_03_market_opportunity",
+      "title": "Oportunidade de Mercado",
+      "summary": "TAM de R$ 4.5B, SAM de R$ 300-600M, crescimento de 28% ao ano, 50.000 escritórios no Brasil",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_04_solution",
+      "title": "A Solução",
+      "summary": "NEXOR LEGAL: Plataforma integrada que unifica, conecta, automatiza e fornece inteligência relacional",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_05_four_pillars",
+      "title": "Os 4 Pilares",
+      "summary": "Gestão de Casos, Inteligência de Clientes, Rastreamento de Prazos, Análise Jurídica Integrada",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_06_market_segments",
+      "title": "5 Segmentos de Mercado",
+      "summary": "Tributaristas, Consórcio, Multidisciplinares, Hubs/Aceleradoras, Governo/Terceiro Setor - R$ 2B oportunidade",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_07_business_model",
+      "title": "Modelo de Negócio",
+      "summary": "SaaS com 4 fluxos: Assinatura (70%), Implementação (15%), Marketplace (10%), Dados (5%)",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_08_financial_projections",
+      "title": "Projeções Financeiras",
+      "summary": "Ano 1: R$ 3M, Ano 2: R$ 18M, Ano 3: R$ 60M, Ano 5: R$ 200M com margem de 70%",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_09_competitive_advantage",
+      "title": "Diferenciais Competitivos",
+      "summary": "Especialização, Inteligência Relacional, Integração com Tribunais, Preço, Mercado Brasileiro",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_10_roadmap",
+      "title": "Roadmap Estratégico",
+      "summary": "7 fases: MVP (Completo), Matchmaking, Tribunais, IA, Mobile, Marketplace, Global",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_11_investment_opportunity",
+      "title": "Oportunidade de Investimento",
+      "summary": "Buscamos R$ 5M em Série A, valuation R$ 50M, retorno esperado 10x em 3 anos",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_12_call_to_action",
+      "title": "Próximos Passos",
+      "summary": "Contato, agendar demo, discussão de termos, due diligence - transforme o setor jurídico com NEXOR",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}
